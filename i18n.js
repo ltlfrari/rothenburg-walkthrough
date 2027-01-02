@@ -16,7 +16,7 @@ const DE = {
   'Photo info': 'Fotoinfo', 'The photograph behind what you are looking at': 'Das Foto hinter dem, was Sie gerade sehen',
   'Contact us': 'Kontakt', 'About map data': 'Über die Kartendaten',
   'Mapped town': 'Kartierte Stadt', 'Surveyed terrain and photo surfaces': 'Vermessenes Gelände und Fotoflächen',
-  'Hide places': 'Orte ausblenden', 'Surface detail': 'Oberflächendetails', 'Places': 'Orte',
+  'Hide places': 'Orte ausblenden', 'Hide map': 'Karte ausblenden', 'Map': 'Karte', 'Surface detail': 'Oberflächendetails', 'Places': 'Orte',
   'Photo-guided close-ups': 'Fotogeführte Nahansichten', 'Survey model (previous)': 'Vermessungsmodell (früher)',
   'Plönlein V18 multi-view scan (experimental)': 'Plönlein V18 Mehrbild-Scan (experimentell)',
   'Plönlein V15 measured scan (experimental)': 'Plönlein V15 Messscan (experimentell)',

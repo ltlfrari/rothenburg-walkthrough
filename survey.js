@@ -717,7 +717,7 @@ function bindUI(){
  $('#names').onclick=()=>setStreetNames((nameStyle+1)%NAME_STYLES.length);
  $('#surfaceLayer').onchange=e=>selectSurface(e.target.value);$('#fly').onclick=toFly;$('#walk').onclick=toWalk;$('#home').onclick=overview;$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
  $('#info').onclick=()=>$('#infoDialog').showModal();$('#closeInfo').onclick=()=>$('#infoDialog').close();
- $('#collapse').onclick=()=>{$('#places').hidden=true;$('#expand').hidden=false};$('#expand').onclick=()=>{$('#places').hidden=false;$('#expand').hidden=true};
+ $('#mapHide').onclick=()=>{$('#mapPanel').hidden=true;$('#mapShow').hidden=false};$('#mapShow').onclick=()=>{$('#mapPanel').hidden=false;$('#mapShow').hidden=true};$('#collapse').onclick=()=>{$('#places').hidden=true;$('#expand').hidden=false};$('#expand').onclick=()=>{$('#places').hidden=false;$('#expand').hidden=true};
  $('#mapZoom').onclick=()=>{mapZoomed=!mapZoomed;$('#mapZoom').textContent=mapZoomed?'Zoom out':'Zoom in';drawMap()};map.addEventListener('click',clickMap);
  $('#closeRoute').onclick=()=>stopRoute(true);$('#routePick').onchange=e=>setRoute(+e.target.value);$('#reverse').onclick=()=>setRoute(routeIndex,!routeReversed);
  $('#play').onclick=()=>{if(!routeState)return;if(routeState.playing){routeState.playing=false;$('#routePanel').classList.remove('playing');$('#play').textContent='Resume'}else startRoute()};
