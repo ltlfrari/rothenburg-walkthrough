@@ -1,0 +1,177 @@
+{
+  "batches": [
+    {
+      "file": "plonlein-v16/patch-00.bin",
+      "texture": "plonlein-v16/136782490.webp",
+      "faces": 913,
+      "label": "Upper approach \u2014 blue inn exterior",
+      "area": 117.32,
+      "sourceId": 136782490,
+      "replacement": true,
+      "surveyFaces": [
+        [
+          117,
+          215
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-01.bin",
+      "texture": "plonlein-v16/136782490.webp",
+      "faces": 103,
+      "label": "Upper approach \u2014 stone corner pier",
+      "area": 4.8,
+      "sourceId": 136782490,
+      "replacement": true,
+      "surveyFaces": [
+        [
+          117,
+          228
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-02.bin",
+      "texture": "plonlein-v16/144499394.webp",
+      "faces": 95,
+      "label": "Upper lane \u2014 adjoining blue fa\u00e7ade",
+      "area": 10.13,
+      "sourceId": 144499394,
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          257
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-03.bin",
+      "texture": "plonlein-v16/136782490.webp",
+      "faces": 359,
+      "label": "Upper approach \u2014 adjoining cream shop",
+      "area": 38.94,
+      "sourceId": 136782490,
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          282
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-04.bin",
+      "texture": "plonlein-v16/144499394.webp",
+      "faces": 274,
+      "label": "Upper lane \u2014 yellow building near tower",
+      "area": 36.88,
+      "sourceId": 144499394,
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          216
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-05.bin",
+      "texture": "plonlein-v16/IMG_1847.webp",
+      "faces": 323,
+      "label": "Lower lane \u2014 white gabled house",
+      "area": 38.85,
+      "sourceId": "IMG_1847",
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          120
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-06.bin",
+      "texture": "plonlein-v16/IMG_1847.webp",
+      "faces": 432,
+      "label": "Lower lane \u2014 orange gabled house",
+      "area": 53.43,
+      "sourceId": "IMG_1847",
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          140
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-07.bin",
+      "texture": "plonlein-v16/IMG_1847.webp",
+      "faces": 386,
+      "label": "Lower lane \u2014 yellow house",
+      "area": 47.39,
+      "sourceId": "IMG_1847",
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          144
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-08.bin",
+      "texture": "plonlein-v16/IMG_1850.webp",
+      "faces": 240,
+      "label": "Lower lane \u2014 narrow cream frontage",
+      "area": 27.91,
+      "sourceId": "IMG_1850",
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          152
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-09.bin",
+      "texture": "plonlein-v16/IMG_1850.webp",
+      "faces": 375,
+      "label": "Lower lane \u2014 far white frontage",
+      "area": 41.05,
+      "sourceId": "IMG_1850",
+      "replacement": true,
+      "surveyFaces": [
+        [
+          100,
+          165
+        ]
+      ],
+      "version": 16
+    },
+    {
+      "file": "plonlein-v16/patch-10.bin",
+      "texture": "plonlein-v16/136782501.webp",
+      "faces": 784,
+      "label": "Pl\u00f6nlein \u2014 photo-mapped fountain masonry (approximate solid)",
+      "area": 11.32,
+      "sourceId": 136782501,
+      "replacement": true,
+      "surveyFaces": [],
+      "version": 16
+    }
+  ],
+  "area": 428.02,
+  "method": "Calibrated and locally corrected photo projection, occlusion masks; approximate fountain masonry solid."
+}

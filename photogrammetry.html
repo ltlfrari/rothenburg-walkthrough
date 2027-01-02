@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rothenburg · Photo scans</title><link rel="stylesheet" href="scan.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><span class="seal">R</span><div><b>Rothenburg</b><small>OB DER TAUBER</small></div></a><div class="tabs"><button data-area="plonlein" class="active">Plönlein</button><button data-area="marktplatz">Marktplatz</button></div><a href="survey.html" class="back">Mapped town &amp; terrain</a><a href="index.html" class="back">Full town walkthrough</a></header>
+<main>
+ <aside>
+  <div class="asideintro"><h1 id="areaTitle">Plönlein</h1><p id="areaDescription">Explore surfaces reconstructed from overlapping photographs.</p></div>
+  <div class="viewlist" id="views"></div>
+  <div class="foot"><span id="areaStats">Loading reconstruction…</span><button id="sources">About this scan &amp; sources</button></div>
+ </aside>
+ <section class="workspace">
+  <div class="toolbar">
+   <div class="switch" aria-label="Display mode"><button data-mode="filled" class="active">Photo surface</button><button data-mode="fusion">Connected scan</button><button data-mode="measured">Measured only</button><button data-mode="cloud">Point cloud</button></div>
+   <div class="actions"><button id="scanWalk" class="primary">Walk the scan</button><button id="compare">Original photo</button><button id="reset">Reset view</button></div>
+  </div>
+  <div id="stage">
+   <div id="referenceBackdrop" aria-hidden="true"></div><div id="renderTarget"></div>
+   <div id="loading"><div class="spinner"></div><span>Loading reconstructed surfaces…</span></div>
+   <div class="scene-label"><h2 id="viewTitle"></h2><span id="viewMeta"></span></div>
+   <div id="routePanel" hidden><div><b id="routeTitle">Captured-view route</b><span id="routePercent">0%</span></div><input type="range" id="routeProgress" min="0" max="1000" value="0" aria-label="Scan route progress"><div class="routeActions"><button id="routeReverse">Reverse route</button><button id="routePause">Pause</button><button id="routeStop">Stop</button></div></div><div class="hud"><span id="renderMode"></span><span id="motionHelp">Drag to look · WASD to move · Q/E altitude · scroll to zoom</span></div>
+   <div class="navpad" aria-label="Move camera"><button data-key="KeyW">↑</button><div><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button></div></div>
+   <div id="photoPanel" hidden><div><span>Original reference photograph</span><button id="closePhoto" aria-label="Close original photo">×</button></div><img id="reference" alt="Original photo for this reconstructed view"></div>
+  </div>
+  <div class="bottom"><div><b>Explore the multi-view 3D reconstruction</b><p id="modeHint">Fused depth from multiple photographs, with textures projected onto a shared surface.</p></div><div class="bottom-options"><label class="combine"><input type="checkbox" id="backdrop" checked> Reference backdrop</label><label class="combine"><input type="checkbox" id="combine"> Combine nearby scans</label></div></div>
+ </section>
+</main>
+<dialog id="sourceDialog"><button class="close" id="closeSources" aria-label="Close">×</button><h2>How the photographs became 3D</h2><p>Feature matching and camera recovery with COLMAP, followed by CPU multi-view plane-sweep stereo. Connected scan mode also reprojects depth samples across calibrated camera views, fuses the oriented samples and reconstructs a shared surface with screened Poisson meshing. It assigns each visible mesh face a photographic texture based on its supported camera projection. The guided scan route interpolates between recovered camera locations; it is not a surveyed walking path. Marktplatz remains two separate local reconstructions. Photo textures are undistorted originals from David Ellis. The optional reference backdrop uses a single original photograph to fill visible gaps only near the original camera position. It fades out as you move away; this is a visual aid, not measured geometry. The separate photo-surface mode also joins nearby verified depth estimates; measured-only mode removes interpolated triangles. The point cloud is the original sparse structure-from-motion reconstruction. These are local, relative-scale scans, not a complete survey or a seamless 360° reconstruction. The existing town model retains its GPS-informed street elevations.</p><h3>Photo sources</h3><p>David Ellis · September 2026. The following online photographs were used in the camera-matching attempts and source comparisons; only the successfully registered ones contribute to a reconstruction. Original online photographs aren't used as the surface textures.</p><div id="credits"></div></dialog>
+<script type="module" src="scan.js"></script>
+</body></html><!--i18n--><style>#flags{position:fixed;right:12px;top:10px;z-index:9;background:#0006;border-radius:6px}</style><script type="module" src="i18n-text.js?v=51b29d15"></script><!--/i18n-->

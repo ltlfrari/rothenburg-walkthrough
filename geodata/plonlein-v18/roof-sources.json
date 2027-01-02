@@ -1,0 +1,71 @@
+[
+  {
+    "photo": "182574630",
+    "file": "roof-dark.webp",
+    "controlPoints": [
+      [
+        327,
+        147
+      ],
+      [
+        406,
+        178
+      ],
+      [
+        459,
+        267
+      ],
+      [
+        384,
+        227
+      ]
+    ],
+    "label": "Dark tile sample, bookshop roof"
+  },
+  {
+    "photo": "109795506",
+    "file": "roof-red.webp",
+    "controlPoints": [
+      [
+        14,
+        111
+      ],
+      [
+        116,
+        112
+      ],
+      [
+        119,
+        170
+      ],
+      [
+        12,
+        168
+      ]
+    ],
+    "label": "Red-brown tile sample, lower-lane roof"
+  },
+  {
+    "photo": "109795484",
+    "file": "roof-rust.webp",
+    "controlPoints": [
+      [
+        390,
+        145
+      ],
+      [
+        463,
+        112
+      ],
+      [
+        468,
+        147
+      ],
+      [
+        390,
+        182
+      ]
+    ],
+    "label": "Reddish tile sample, lower-lane inn roof"
+  }
+]

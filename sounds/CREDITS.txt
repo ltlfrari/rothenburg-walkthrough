@@ -1,0 +1,16 @@
+Sounds in the Christmas scenes
+Band and organ: traditional carols (Stille Nacht, O Tannenbaum, Morgen kommt der Weihnachtsmann) arranged for this
+walkthrough (make_band.py) and played with the GeneralUser GS 2.0.3 instruments by S. Christian Collins (free licence).
+"Silent Night" in bell chimes, Dan Guillano. CC0.
+Crowd voices and footsteps in snow: Red Library sound effects (USC / Sunset Editorial collection), marked CC0.
+Sources: archive.org items SilentNightInBellChimes,
+Red_Library_Crowds_Outdoor, Red_Library_Footsteps_2. Trimmed, levelled and compressed for the walkthrough.
+
+Town sounds by day and on summer evenings (shoppers, children, bird song, pigeons, wing beats, diners, the murmur in
+St. Jakob): Red Library sound effects (USC / Sunset Editorial collection), marked CC0, from the archive.org items
+Red_Library_Crowds_Children (R08-12), Red_Library_Animals_Birds (R01-24, R04-34,
+R01-28, R21-40b) and Red_Library_Crowds_Indoor_1 (R08-14, R05-14, and R08-10 for the shoppers), Red_Library_Crowds_Indoor_2 (R08-37, R07-45, shoppers). Trimmed, levelled and compressed; the murmur is
+softened and given an echo.
+
+Fountains (falling water): Red Library sound effects (USC / Sunset Editorial collection), marked CC0, from the
+archive.org items Red_Library_Water_2 (R27-10) and Red_Library_Water_1 (R23-16). Filtered, mixed and looped.

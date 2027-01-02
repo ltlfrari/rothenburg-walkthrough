@@ -1,0 +1,552 @@
+[
+  {
+    "id": 46094178,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 1-20121109-002.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_1-20121109-002.jpg",
+    "asset": "geodata/corridor/46094178.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580369,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 3-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_3-20160108-001.jpg",
+    "asset": "geodata/corridor/46580369.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580409,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 4, 2-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_4,_2-20160108-001.jpg",
+    "asset": "geodata/corridor/46580409.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 69496591,
+    "title": "File:Rödergasse 8 Rothenburg ob der Tauber 20180510 001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:R%C3%B6dergasse_8_Rothenburg_ob_der_Tauber_20180510_001.jpg",
+    "asset": "geodata/corridor/69496591.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall5.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46580350,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 10-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_10-20160108-001.jpg",
+    "asset": "geodata/corridor/46580350.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall2.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46672064,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 14-20121102-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_14-20121102-001.jpg",
+    "asset": "geodata/corridor/46672064.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580522,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 9-20160108-005.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_9-20160108-005.jpg",
+    "asset": "geodata/corridor/46580522.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 144499418,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 002.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_002.jpg",
+    "asset": "geodata/corridor/144499418.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall0.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 144499415,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 003.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_003.jpg",
+    "asset": "geodata/corridor/144499415.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580593,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 2-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_2-20160108-001.jpg",
+    "asset": "geodata/corridor/46580593.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46179006,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 4-20121102-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_4-20121102-001.jpg",
+    "asset": "geodata/corridor/46179006.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580695,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 6-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_6-20160108-001.jpg",
+    "asset": "geodata/corridor/46580695.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall1.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46580699,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 8-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_8-20160108-001.jpg",
+    "asset": "geodata/corridor/46580699.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall3.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46179033,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 9-20121102-002.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_9-20121102-002.jpg",
+    "asset": "geodata/corridor/46179033.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46178950,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 10-20121102-002.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_10-20121102-002.jpg",
+    "asset": "geodata/corridor/46178950.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall4.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46178962,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 11-20121102-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_11-20121102-001.jpg",
+    "asset": "geodata/corridor/46178962.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall7.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46178969,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 12-20121102-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_12-20121102-001.jpg",
+    "asset": "geodata/corridor/46178969.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46178974,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 13-20121102-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_13-20121102-001.jpg",
+    "asset": "geodata/corridor/46178974.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall6.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 46178982,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 15-20121102-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_15-20121102-001.jpg",
+    "asset": "geodata/corridor/46178982.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 22523585,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 17-001.JPG",
+    "artist": "Tilman2007",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_17-001.JPG",
+    "asset": "geodata/corridor/22523585.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/approx-wall8.jpg",
+        "changes": "Perspective-rectified upper-story window/plaster module, feathered edges, repeated on unidentified walls as an explicitly approximate material."
+      }
+    ]
+  },
+  {
+    "id": 22523592,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 18-001.JPG",
+    "artist": "Tilman2007",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_18-001.JPG",
+    "asset": "geodata/corridor/22523592.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 22523599,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 20-001.JPG",
+    "artist": "Tilman2007",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_20-001.JPG",
+    "asset": "geodata/corridor/22523599.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 128890023,
+    "title": "File:Gebäudefront Hafengasse 24.jpg",
+    "artist": "Rosty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Geb%C3%A4udefront_Hafengasse_24.jpg",
+    "asset": "geodata/corridor/128890023.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580453,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 6-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_6-20160108-001.jpg",
+    "asset": "geodata/corridor/46580453.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 128228656,
+    "title": "File:Röderbrunnen Rothenburg ob der Tauber 20230122 0002.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:R%C3%B6derbrunnen_Rothenburg_ob_der_Tauber_20230122_0002.jpg",
+    "asset": "geodata/corridor/128228656.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 144499721,
+    "title": "File:GER Rothenburg ob der Tauber, Hafengasse 001.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_Hafengasse_001.jpg",
+    "asset": "geodata/corridor/hafengasse-paving.jpg",
+    "changes": "Cropped and projectively rectified paving sample; broad lighting normalized; edge-blended and periodically repeated for continuous approximate material."
+  },
+  {
+    "id": 144499733,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 013.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_013.jpg",
+    "asset": "geodata/corridor/roedergasse-paving.jpg",
+    "changes": "Cropped and projectively rectified paving sample; broad lighting normalized; edge-blended and periodically repeated for continuous approximate material."
+  },
+  {
+    "id": 22523862,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 5-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_5-001.jpg",
+    "asset": "geodata/corridor/22523862.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580485,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse 6-20160108-007.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_6-20160108-007.jpg",
+    "asset": "geodata/corridor/46580485.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580531,
+    "title": "File:Rothenburg ob der Tauber, Rödergasse, Ansicht von Osten-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_R%C3%B6dergasse,_Ansicht_von_Osten-20160108-001.jpg",
+    "asset": "geodata/corridor/46580531.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 163674209,
+    "title": "File:Colourful houses in Rothenburg 2.jpg",
+    "artist": "Einaz80",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Colourful_houses_in_Rothenburg_2.jpg",
+    "asset": "geodata/corridor/163674209.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 144499414,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 004.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_004.jpg",
+    "asset": "geodata/corridor/144499414.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": "IMG_1973",
+    "title": "IMG_1973 — David’s evening photograph of Rödergasse",
+    "artist": "David (site contributor)",
+    "license": "User-supplied photograph; not independently licensed",
+    "licenseUrl": "",
+    "url": "scans/roder-reference/IMG_1973.jpg",
+    "asset": "geodata/corridor/IMG_1973.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": "IMG_1972",
+    "title": "IMG_1972 — David’s evening photograph of Rödergasse",
+    "artist": "David (site contributor)",
+    "license": "User-supplied photograph; not independently licensed",
+    "licenseUrl": "",
+    "url": "scans/roder-reference/IMG_1972.jpg",
+    "asset": "geodata/corridor/IMG_1972.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 144499773,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 010.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_010.jpg",
+    "asset": "geodata/corridor/144499773.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 144499734,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 012.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_012.jpg",
+    "asset": "geodata/corridor/144499734.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 52408614,
+    "title": "File:Rothenburg ob der tauber Germany - panoramio - Chanilim714.jpg",
+    "artist": "Chanilim714",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_tauber_Germany_-_panoramio_-_Chanilim714.jpg",
+    "asset": "geodata/corridor/52408614.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580652,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 23, 25-20160108-002.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_23,_25-20160108-002.jpg",
+    "asset": "geodata/corridor/46580652.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46580669,
+    "title": "File:Rothenburg ob der Tauber, Hafengasse 23, 25-20160108-005.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Hafengasse_23,_25-20160108-005.jpg",
+    "asset": "geodata/corridor/46580669.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 5649296,
+    "title": "File:Rodergasse.JPG",
+    "artist": "Istvánka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rodergasse.JPG",
+    "asset": "geodata/corridor/5649296.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV."
+  },
+  {
+    "id": 46583399,
+    "title": "File:Rothenburg ob der Tauber, Stadtbefestigung, Röderbogen, Feldseite-20121112-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Stadtbefestigung,_R%C3%B6derbogen,_Feldseite-20121112-001.jpg",
+    "asset": "geodata/corridor/46583399.jpg",
+    "changes": "Resized JPEG; projected onto the surveyed gateway geometry with aperture alignment; UV cropping."
+  },
+  {
+    "id": 46583426,
+    "title": "File:Rothenburg ob der Tauber, Stadtbefestigung, Röderbogen, Stadtseite-20121109-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Stadtbefestigung,_R%C3%B6derbogen,_Stadtseite-20121109-001.jpg",
+    "asset": "geodata/corridor/46583426.jpg",
+    "changes": "Resized JPEG; projected onto the surveyed gateway geometry with aperture alignment; UV cropping."
+  },
+  {
+    "id": 144499542,
+    "title": "File:GER Rothenburg ob der Tauber, Rödergasse 007.jpg",
+    "artist": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GER_Rothenburg_ob_der_Tauber,_R%C3%B6dergasse_007.jpg",
+    "asset": "geodata/corridor/144499542.jpg",
+    "changes": "Resized JPEG; projected onto the surveyed gateway geometry with aperture alignment; UV cropping.",
+    "derivedAssets": [
+      {
+        "asset": "geodata/corridor/v11-markusturm-stone.jpg",
+        "changes": "Wall-specific masonry sample cropped from the actual Markusturm; mirrored/repeated as an approximate material for obscured tower walls."
+      }
+    ]
+  },
+  {
+    "id": 22865399,
+    "title": "File:Rothenburg ob der Tauber, Marktplatz Ostseite-006.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Marktplatz_Ostseite-006.jpg",
+    "asset": "geodata/corridor/22865399.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV. Some historical façade imagery retains pedestrians or period colours."
+  },
+  {
+    "id": 72245996,
+    "title": "File:Marktplatz 6, 7 Rothenburg ob der Tauber 20180216 001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Marktplatz_6,_7_Rothenburg_ob_der_Tauber_20180216_001.jpg",
+    "asset": "geodata/corridor/72245996.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV. Some historical façade imagery retains pedestrians or period colours."
+  },
+  {
+    "id": 66633868,
+    "title": "File:Marktplatz 7 Rothenburg ob der Tauber 20180216 001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Marktplatz_7_Rothenburg_ob_der_Tauber_20180216_001.jpg",
+    "asset": "geodata/corridor/66633868.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV. Some historical façade imagery retains pedestrians or period colours."
+  },
+  {
+    "id": 51090988,
+    "title": "File:Rothenburg ob der Tauber, Marktplatz 7-20160108-002.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Marktplatz_7-20160108-002.jpg",
+    "asset": "geodata/corridor/51090988.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV. Some historical façade imagery retains pedestrians or period colours."
+  },
+  {
+    "id": 46585169,
+    "title": "File:Rothenburg ob der Tauber, Marktplatz 7, Nebengebäude Hafengasse-20160108-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber,_Marktplatz_7,_Nebengeb%C3%A4ude_Hafengasse-20160108-001.jpg",
+    "asset": "geodata/corridor/46585169.jpg",
+    "changes": "Resized JPEG; mapped by hand to surveyed wall planes; perspective projection and cropping by UV. Some historical façade imagery retains pedestrians or period colours."
+  },
+  {
+    "id": "IMG_1929-market-paving",
+    "title": "Marktplatz paving crop from IMG_1929",
+    "artist": "David (site contributor)",
+    "license": "Contributor-supplied photo",
+    "licenseUrl": "",
+    "url": "",
+    "asset": "geodata/corridor/market-paving.jpg",
+    "changes": "Paving-only crop, perspective rectified, broad brightness correction, edge-blended, repeated at estimated stone scale. No full source image or people included."
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "batches": [
+    {
+      "file": "plonlein-v17/patch-00.bin",
+      "texture": "plonlein-v17/144499670.webp",
+      "faces": 1327,
+      "label": "Upper branch \u2014 adjoining peach fa\u00e7ade",
+      "area": 68.73,
+      "sourceId": 144499670,
+      "surveyFaces": [
+        [
+          100,
+          504
+        ]
+      ],
+      "version": 17,
+      "replacement": true,
+      "partial": false
+    },
+    {
+      "file": "plonlein-v17/patch-01.bin",
+      "texture": "plonlein-v17/144499670.webp",
+      "faces": 339,
+      "label": "Upper branch \u2014 green gabled house",
+      "area": 30.33,
+      "sourceId": 144499670,
+      "surveyFaces": [
+        [
+          100,
+          188
+        ]
+      ],
+      "version": 17,
+      "replacement": true,
+      "partial": false
+    },
+    {
+      "file": "plonlein-v17/patch-02.bin",
+      "texture": "plonlein-v17/182574630.webp",
+      "faces": 118,
+      "label": "Lower lane \u2014 cream fa\u00e7ade beside half-timbered shop",
+      "area": 6.4,
+      "sourceId": 182574630,
+      "surveyFaces": [
+        [
+          100,
+          67
+        ]
+      ],
+      "version": 17,
+      "replacement": true,
+      "partial": false
+    },
+    {
+      "file": "plonlein-v17/patch-03.bin",
+      "texture": "plonlein-v17/144499670.webp",
+      "faces": 281,
+      "label": "Pl\u00f6nlein house \u2014 uphill side, new street-level photo",
+      "area": 20.04,
+      "sourceId": 144499670,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          172
+        ]
+      ],
+      "version": 17
+    },
+    {
+      "file": "plonlein-v17/patch-04.bin",
+      "texture": "plonlein-v17/109795506.webp",
+      "faces": 6956,
+      "label": "Kobolzeller Tor \u2014 closer north fa\u00e7ade photograph",
+      "area": 53.65,
+      "sourceId": 109795506,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          101,
+          21
+        ],
+        [
+          101,
+          22
+        ],
+        [
+          101,
+          25
+        ],
+        [
+          101,
+          26
+        ],
+        [
+          101,
+          55
+        ],
+        [
+          101,
+          56
+        ],
+        [
+          101,
+          57
+        ],
+        [
+          101,
+          58
+        ],
+        [
+          101,
+          59
+        ],
+        [
+          101,
+          60
+        ],
+        [
+          101,
+          61
+        ],
+        [
+          101,
+          62
+        ],
+        [
+          101,
+          63
+        ],
+        [
+          101,
+          64
+        ],
+        [
+          101,
+          65
+        ],
+        [
+          101,
+          66
+        ]
+      ],
+      "version": 17
+    },
+    {
+      "file": "plonlein-v17/patch-05.bin",
+      "texture": "plonlein-v17/182574630.webp",
+      "faces": 539,
+      "label": "Green gabled bookshop \u2014 left portion",
+      "area": 30.31,
+      "sourceId": 182574630,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          98
+        ],
+        [
+          100,
+          99
+        ]
+      ],
+      "version": 17
+    },
+    {
+      "file": "plonlein-v17/patch-06.bin",
+      "texture": "plonlein-v17/182574630.webp",
+      "faces": 569,
+      "label": "Green gabled bookshop \u2014 right portion",
+      "area": 30.87,
+      "sourceId": 182574630,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          98
+        ],
+        [
+          100,
+          99
+        ]
+      ],
+      "version": 17
+    },
+    {
+      "file": "plonlein-v17/patch-07.bin",
+      "texture": "plonlein-v17/182574630.webp",
+      "faces": 657,
+      "label": "Kobolzeller Steige 2 \u2014 detailed half-timbered shop",
+      "area": 39.41,
+      "sourceId": 182574630,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          86
+        ]
+      ],
+      "version": 17
+    },
+    {
+      "file": "plonlein-v17/patch-08.bin",
+      "texture": "plonlein-v17/182574630.webp",
+      "faces": 384,
+      "label": "Kobolzeller Steige 2 \u2014 photographed upper gable",
+      "area": 17.24,
+      "sourceId": 182574630,
+      "surveyFaces": [
+        [
+          100,
+          86
+        ]
+      ],
+      "version": 17,
+      "replacement": false,
+      "partial": true
+    },
+    {
+      "file": "plonlein-v17/patch-09.bin",
+      "texture": "plonlein-v17/144499670.webp",
+      "faces": 504,
+      "label": "Pl\u00f6nlein house \u2014 uphill side at pavement level",
+      "area": 11.73,
+      "sourceId": 144499670,
+      "surveyFaces": [
+        [
+          100,
+          172
+        ]
+      ],
+      "version": 17,
+      "replacement": false,
+      "partial": true
+    }
+  ],
+  "area": 308.71,
+  "method": "calibrated projection with local manual landmark correction, occlusion masks and direct tower rectification; original survey geometry retained"
+}

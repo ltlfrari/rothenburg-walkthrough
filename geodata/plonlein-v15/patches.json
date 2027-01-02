@@ -1,0 +1,270 @@
+{
+  "area": 541.0430100196772,
+  "batches": [
+    {
+      "file": "plonlein-v15/wall-00.bin",
+      "texture": "plonlein-v15/136782501.webp",
+      "faces": 48,
+      "label": "Pl\u00f6nlein 2 \u2014 north gable",
+      "area": 9.81,
+      "sourceId": 136782501,
+      "replacement": true,
+      "partial": false,
+      "surveyFaces": [
+        [
+          100,
+          177
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-01.bin",
+      "texture": "plonlein-v15/136782501.webp",
+      "faces": 52,
+      "label": "Pl\u00f6nlein 2 \u2014 upper front timber and windows",
+      "area": 10.69,
+      "sourceId": 136782501,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          176
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-02.bin",
+      "texture": "plonlein-v15/136782501.webp",
+      "faces": 384,
+      "label": "Pl\u00f6nlein 2 \u2014 downhill side, upper",
+      "area": 58.68,
+      "sourceId": 136782501,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          173
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-03.bin",
+      "texture": "plonlein-v15/144499674.webp",
+      "faces": 143,
+      "label": "Pl\u00f6nlein 2 \u2014 uphill side",
+      "area": 28.87,
+      "sourceId": 144499674,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          172
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-04.bin",
+      "texture": "plonlein-v15/144499674.webp",
+      "faces": 2406,
+      "label": "Siebersturm \u2014 north fa\u00e7ade",
+      "area": 124.16,
+      "sourceId": 144499674,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          101,
+          273
+        ],
+        [
+          101,
+          274
+        ],
+        [
+          101,
+          278
+        ],
+        [
+          101,
+          279
+        ],
+        [
+          101,
+          280
+        ],
+        [
+          101,
+          281
+        ],
+        [
+          101,
+          282
+        ],
+        [
+          101,
+          283
+        ],
+        [
+          101,
+          284
+        ],
+        [
+          101,
+          285
+        ],
+        [
+          101,
+          286
+        ],
+        [
+          101,
+          287
+        ],
+        [
+          101,
+          304
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-05.bin",
+      "texture": "plonlein-v15/136782500.webp",
+      "faces": 3159,
+      "label": "Kobolzeller Tor \u2014 north fa\u00e7ade",
+      "area": 73.9,
+      "sourceId": 136782500,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          101,
+          21
+        ],
+        [
+          101,
+          22
+        ],
+        [
+          101,
+          25
+        ],
+        [
+          101,
+          26
+        ],
+        [
+          101,
+          55
+        ],
+        [
+          101,
+          56
+        ],
+        [
+          101,
+          57
+        ],
+        [
+          101,
+          58
+        ],
+        [
+          101,
+          59
+        ],
+        [
+          101,
+          60
+        ],
+        [
+          101,
+          61
+        ],
+        [
+          101,
+          62
+        ],
+        [
+          101,
+          63
+        ],
+        [
+          101,
+          64
+        ],
+        [
+          101,
+          65
+        ],
+        [
+          101,
+          66
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-06.bin",
+      "texture": "plonlein-v15/54293414.webp",
+      "faces": 520,
+      "label": "Lower lane \u2014 green gabled bookshop",
+      "area": 79.08,
+      "sourceId": 54293414,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          98
+        ],
+        [
+          100,
+          99
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-07.bin",
+      "texture": "plonlein-v15/54293414.webp",
+      "faces": 258,
+      "label": "Lower lane \u2014 adjoining half-timbered shop",
+      "area": 42.77,
+      "sourceId": 54293414,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          86
+        ]
+      ],
+      "version": 15
+    },
+    {
+      "file": "plonlein-v15/wall-08.bin",
+      "texture": "plonlein-v15/144499394.webp",
+      "faces": 740,
+      "label": "Upper lane \u2014 blue house",
+      "area": 113.08,
+      "sourceId": 144499394,
+      "replacement": false,
+      "partial": true,
+      "surveyFaces": [
+        [
+          100,
+          255
+        ]
+      ],
+      "version": 15
+    }
+  ]
+}
